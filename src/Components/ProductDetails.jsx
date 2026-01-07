@@ -12,24 +12,20 @@ function ProductDetails() {
       .then((res) => res.json())
       .then((data) => {
         setProduct(data);
-        setMainImage(data.thumbnail); // الصورة الأساسية
+        setMainImage(data.thumbnail);
       });
   }, [productId]);
 
   return (
     <div className="container mt-5">
       <div className="row">
-        {/* --- الصور --- */}
         <div className="col-md-6">
-          {/* الصورة الرئيسية */}
           <img
             src={mainImage}
             alt="product"
             className="img-fluid mb-3 main-image"
             style={{ borderRadius: "10px", width: "100%" }}
           />
-
-          {/* صور صغيرة تحتها */}
           <div className="d-flex gap-2">
             {product.images &&
               product.images.map((img, i) => (
@@ -50,8 +46,6 @@ function ProductDetails() {
               ))}
           </div>
         </div>
-
-        {/* --- بيانات المنتج --- */}
         <div className="col-md-6">
           <h2>{product.title}</h2>
           <p>{product.description}</p>

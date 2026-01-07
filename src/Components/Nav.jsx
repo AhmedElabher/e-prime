@@ -73,13 +73,12 @@ function Header({ GetProductsinCategory, categories }) {
       </Navbar>
       <Navbar expand="lg" className="mynav-two p-2">
         <Container fluid className="d-flex align-items-center">
-          {/* Burger Icon */}
           <FaBars
             className="text-white fs-2 me-3 burger"
             onClick={handleShow}
             style={{ cursor: "pointer" }}
           />
-          {/* Links beside sidebar */}
+
           <Nav className="me-3 d-flex align-items-center navbar-links">
             <Link to="contact" className="contact-link">
               📞 Contact
@@ -87,8 +86,6 @@ function Header({ GetProductsinCategory, categories }) {
           </Nav>
         </Container>
       </Navbar>
-
-      {/* Sidebar Offcanvas */}
       <Offcanvas show={show} onHide={handleClose}>
         <Offcanvas.Header closeButton>
           <Offcanvas.Title className="fw-bold">Hello, Sign in</Offcanvas.Title>

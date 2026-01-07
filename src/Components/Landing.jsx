@@ -12,7 +12,7 @@ import slide4 from "../Images/slide4.jpg";
 import { useRef } from "react";
 
 function Landing({ products, categories, GetProducts, GetProductsinCategory }) {
-  const productsRef = useRef(null); // هنا الref
+  const productsRef = useRef(null);
 
   const scrollToProducts = () => {
     productsRef.current.scrollIntoView({ behavior: "smooth" });
