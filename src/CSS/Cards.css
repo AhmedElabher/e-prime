@@ -1,0 +1,20 @@
+.title {
+  font-size: 17px;
+}
+.description {
+  font-size: 14px;
+}
+.p {
+  font-size: 12px;
+  color: grey;
+}
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-content: center;
+  margin: 20px auto;
+}
+.collection {
+  margin: 20px auto;
+}

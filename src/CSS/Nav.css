@@ -1,0 +1,44 @@
+.mynav {
+  background-color: #0f1111 !important;
+}
+.mynav-two {
+  background-color: #252f3e !important;
+}
+.mynav-two .link {
+  color: white !important;
+}
+.cart {
+  font-size: 30px;
+  text-align: center;
+}
+.cart-side {
+  text-align: center;
+  margin: 10px 20px 0 0;
+  cursor: pointer;
+  color: white;
+}
+.sign-in {
+  text-align: center;
+  margin: 10px 20px 0 0;
+  cursor: pointer;
+  color: white;
+}
+.sign {
+  font-size: 30px;
+  text-align: center;
+}
+.logo {
+  font-size: 30px;
+  font-weight: bold;
+  color: aliceblue;
+}
+.contact-link {
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+}
+.tools {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
