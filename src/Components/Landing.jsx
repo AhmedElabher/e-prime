@@ -84,7 +84,7 @@ function Landing({ products, categories, GetProducts, GetProductsinCategory }) {
               </div>
             </Carousel.Item>
             <Carousel.Item>
-              <div className="slider-contect">
+              <div className="slider-content">
                 <img className="slider-img" src={slide4} alt="Slide 4" />
                 <div className="slider-overlay">
                   <button className="slider-btn" onClick={scrollToProducts}>

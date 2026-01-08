@@ -75,7 +75,7 @@
 }
 @media (max-width: 768px) {
   .sidebar {
-    width: 300px;
+    width: 100%;
     padding: 18px;
     border-radius: 10px;
     position: relative;
@@ -212,29 +212,53 @@
   transform: translateX(2px);
 }
 /* Responsive */
-@media (max-width: 992px) {
+@media (max-width: 1024px) {
   .slider-content {
     height: 340px;
   }
-
+  .slider-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.35);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 40px;
+    color: white;
+  }
   .slider-btn {
     padding: 12px 28px;
     font-size: 15px;
+    margin: 20px auto;
+    width: 70%;
+  }
+  .slider-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
   }
 }
 @media (max-width: 768px) {
   .slider-overlay {
-    align-items: flex-end;
-    padding: 16px;
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.35);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 40px;
+    color: white;
   }
-
   .slider-btn {
-    width: 70%;
-    padding: 12px 0;
-    margin: 0;
+    padding: 12px 28px;
+    font-size: 15px;
+    margin: 20px auto;
   }
 }
-@media (max-width: 768px) {
+@media (max-width: 1024px) {
   .discount-overlay {
     justify-content: center;
     align-items: center;
